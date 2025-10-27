@@ -11,8 +11,8 @@ import { Providers } from "./providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "My Awesome App",
-  description: "A test app for sub accounts",
+  title: "Sub Account Faucet",
+  description: "A faucet for sub accounts",
 };
 
 export default async function RootLayout(props: { children: ReactNode }) {
