@@ -4,7 +4,7 @@ import { baseAccount } from "wagmi/connectors";
 
 export function getConfig() {
   return createConfig({
-    chains: [base, baseSepolia],
+    chains: [baseSepolia, base],
     connectors: [
       baseAccount({
         preference: {
