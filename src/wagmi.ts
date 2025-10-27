@@ -8,7 +8,9 @@ export function getConfig() {
     connectors: [
       baseAccount({
         preference: {
-          walletUrl: "https://keys-dev.coinbase.com/connect",
+          walletUrl:
+            process.env.NEXT_PUBLIC_WALLET_URL ??
+            "https://keys-dev.coinbase.com/connect",
         },
         appLogoUrl: process.env.NEXT_PUBLIC_APP_LOGO_URL,
         appName: process.env.NEXT_PUBLIC_APP_NAME,
